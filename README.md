@@ -1,6 +1,7 @@
 # Student App Relational CRUD & User Management
 
-[View Project Documentation](https://drive.google.com/file/d/1O1SAxJXIYLemolzlCdsOiBhc2ccs3x2Y/view?usp=sharing)
+[![View Project Documentation](https://github.com/user-attachments/assets/dc125eee-fdfa-476d-a54d-ce4f55e5d440)](https://drive.google.com/file/d/1O1SAxJXIYLemolzlCdsOiBhc2ccs3x2Y/view?usp=sharing)
+
 
 PHP + MySQL (MySQLi) project demonstrating:
 - One-to-many relationship (`majors` --> `students`) with FOREIGN KEY
@@ -24,7 +25,7 @@ PHP + MySQL (MySQLi) project demonstrating:
 ## Roles
 | Action | admin | staff |
 |---|---|---|
-| View dashboard | ✅ | ✅ |
-| Add / edit students | ✅ | ✅ |
-| Delete students | ✅ | ❌ |
-| Manage users | ✅ | ❌ |
+| View dashboard | Yes | Yes |
+| Add / edit students | Yes | Yes |
+| Delete students | Yes | NO |
+| Manage users | Yes | No |
