@@ -1,4 +1,6 @@
-# Student App — Relational CRUD & User Management
+# Student App Relational CRUD & User Management
+
+[View Project Documentation](https://drive.google.com/file/d/1O1SAxJXIYLemolzlCdsOiBhc2ccs3x2Y/view?usp=sharing)
 
 PHP + MySQL (MySQLi) project demonstrating:
 - One-to-many relationship (`majors` --> `students`) with FOREIGN KEY
