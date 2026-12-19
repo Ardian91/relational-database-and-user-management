@@ -1,5 +1,6 @@
 # Student App Relational CRUD & User Management
 
+Click the thumbnail below for video documentation
 [![View Project Documentation](https://github.com/user-attachments/assets/dc125eee-fdfa-476d-a54d-ce4f55e5d440)](https://drive.google.com/file/d/1O1SAxJXIYLemolzlCdsOiBhc2ccs3x2Y/view?usp=sharing)
 
 
